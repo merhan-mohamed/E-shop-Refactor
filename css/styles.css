@@ -1,0 +1,191 @@
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif !important
+}
+
+/***************Navbar Section************************/
+
+nav .navBtn:hover {
+  text-decoration: underline;
+}
+.logo {
+  width: 100px;
+  height: 70px;
+}
+.navbar {
+  padding-top: 0px !important;
+  padding-bottom: 0px !important;
+}
+
+/************main section*******************/
+.card-img-top {
+  object-fit: contain;
+  height: 20rem;
+  padding-right: 35px;
+  padding-left: 35px;
+  padding-top: 10px;
+}
+
+.mainGap {
+  gap: 3.5rem;
+  margin:auto;
+  justify-content:space-between
+}
+.card {
+  border: 1px solid rgb(13 110 253) !important;
+}
+.card:hover {
+  transform: scale(1.1);
+  transition: 0.2s ease-in-out all;
+}
+.SelectANDSearch{
+  align-items: center;
+}
+
+/*******************Login Page********************************/
+.Login {
+  width: 50rem;
+}
+.disabled {
+  background-color: #ccc !important;
+  color: #666 !important;
+  cursor: not-allowed !important;
+  opacity: 0.7 !important;
+}
+.page-link {
+  position: relative;
+  display: block;
+  color: #0d6efd;
+  text-decoration: none;
+  background-color: #fff;
+  border: 1px solid #dee2e6;
+  transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out,
+    border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+/*******************Login Div***************************/
+#UserDiv {
+  display: none;
+}
+.dropdown-menu[data-bs-popper] {
+  left: -110px !important;
+}
+.dropdown-menu {
+  width: 22rem;
+  margin-top: 7px !important;
+  margin-right: 5px !important;
+  padding-right: 10px !important;
+  padding-left: 10px !important;
+}
+
+.space {
+  margin-right: 20px;
+}
+#TotalItems:hover,
+#TotalItems:focus {
+  background-color: unset !important;
+}
+/********************Login Dropmenu*******************************/
+.dropdown-toggle::after {
+  display: none !important;
+}
+.dropdown-menu {
+  background-color: #0d6efd !important;
+  background-clip: unset !important;
+  border: unset !important;
+}
+/*************Cart Badge***********************/
+.badgeItem {
+  width: 25px ;
+  height: 25px ;
+  background-color: white;
+  border-radius: 50%;
+  position: absolute ;
+  top: -8px ;
+  right: -14px ;
+  font-size: 15px ;
+  color: #0d6efd ;
+}
+#Cart {
+  position: relative !important;
+}
+
+.footer{
+  height: 15rem;
+}
+
+.CartBadgeNum{
+  display: none ;
+}
+
+/*****************************media query*************************************/
+@media (min-width:1440px) {
+   .prod{
+    width: 20rem !important;
+  }
+  
+}
+@media (min-width:1199px) and (max-width:1399px){
+   .prod{
+    width: 20rem !important;
+  }
+  
+}
+@media (min-width: 992px) and (max-width: 1199px){
+  .prod{
+    width: 20rem !important;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 992px){
+  .prod{
+    width: 20rem !important;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 768px){
+   .prod{
+    width: 20rem !important;
+  }
+   .mainGap{
+    justify-content: center !important;
+  }
+}
+
+@media (min-width:319px) and (max-width:576px){
+  .Head,
+  #logout
+ {
+    font-size: 13px !important;
+    font-weight: unset !important;
+  }
+  .prod{
+    width: 18rem !important;
+  }
+  .prod:hover,
+  .card:hover{
+    transform: unset !important;
+    transition: unset !important
+  }
+  .SelectANDSearch{
+    flex-direction: column !important;
+    gap:10px !important;
+    align-items: unset !important;
+  }
+  #Selected{
+    margin-right: unset !important
+  }
+  .mainGap{
+    justify-content: center !important;
+  }
+  .prodDetails {
+    flex-direction: column;
+  }
+  .detailsnum{
+    flex-direction: column;
+  }
+  .card{
+    width: 15rem !important;
+    margin: auto;
+  }
+}

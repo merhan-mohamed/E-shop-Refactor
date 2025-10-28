@@ -2,12 +2,15 @@
 const SearchBar = (e) => {
   const value = e.currentTarget.value.trim().toLowerCase();
   const cards = document.querySelectorAll(".main .card");
+  const page = document.getElementById("page")
   for (let card of cards) {
     const TextSearch = [...card.querySelectorAll("#Title, #Category, #Color")];
     if (
       TextSearch.some((item) => item.textContent.toLowerCase().includes(value))
     ) {
       card.style.display = "";
+      page.style.display = "none"
+       
     } else {
       card.style.display = "none";
     }
@@ -51,7 +54,7 @@ function displayPage(page) {
   const startIndex = (CurrentPage - 1) * CardsPerPage;
   const endIndex = startIndex + CardsPerPage;
 
-  Cards.forEach((card, index) => {
+ Cards.forEach((card, index) => {
     if (index >= startIndex && index < endIndex) {
       card.style.display = "block";
       nextBtn.classList.remove("disabled");

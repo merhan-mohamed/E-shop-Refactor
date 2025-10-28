@@ -29,7 +29,7 @@ nav .navBtn:hover {
 .mainGap {
   gap: 3.5rem;
   margin:auto;
-  justify-content:space-between
+  justify-content:center
 }
 .card {
   border: 1px solid rgb(13 110 253) !important;
@@ -119,9 +119,21 @@ nav .navBtn:hover {
 }
 
 /*****************************media query*************************************/
-@media (min-width:1440px) {
+
+@media (min-width:1510px) {
+  .dropdown-menu{
+    width: 22rem !important;
+    margin-left: unset !important;
+  }
+  
+}
+@media (min-width:1399px)  and (max-width:1510px){
    .prod{
     width: 20rem !important;
+  }
+   .dropdown-menu{
+    width: 0rem !important;
+    margin-left: 60px !important;
   }
   
 }
@@ -129,17 +141,29 @@ nav .navBtn:hover {
    .prod{
     width: 20rem !important;
   }
+   .dropdown-menu{
+    width: 0rem !important;
+    margin-left: 60px !important;
+  }
   
 }
 @media (min-width: 992px) and (max-width: 1199px){
   .prod{
     width: 20rem !important;
   }
+   .dropdown-menu{
+    width: 0rem !important;
+    margin-left: 60px !important;
+  }
 }
 
 @media (min-width: 768px) and (max-width: 992px){
   .prod{
     width: 20rem !important;
+  }
+   .dropdown-menu{
+    width: 0rem !important;
+    margin-left: 60px !important;
   }
 }
 
@@ -149,6 +173,10 @@ nav .navBtn:hover {
   }
    .mainGap{
     justify-content: center !important;
+  }
+   .dropdown-menu{
+    width: 0rem !important;
+    margin-left: 60px !important;
   }
 }
 
@@ -187,5 +215,9 @@ nav .navBtn:hover {
   .card{
     width: 15rem !important;
     margin: auto;
+  }
+  .dropdown-menu{
+    width: 0rem !important;
+    margin-left: 60px !important;
   }
 }

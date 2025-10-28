@@ -47,7 +47,7 @@ let SelectedItems = AllMyProducts.map((item) => {
     </div>
     <div class="col-md-8">
       <div class="card-body">
-        <p class="card-title fw-bold">${item.title}</p>
+        <p class="card-title fw-bold" id="ttt">${item.title}</p>
         <p class="card-category fw-bold">${item.category}</p>
         <p class="card-color fw-bold">${item.color}</p>
         <p class="card-price fw-bold">
@@ -56,7 +56,7 @@ let SelectedItems = AllMyProducts.map((item) => {
         </p>
       </div>
       <div class="detailsnum d-flex justify-content-between align-items-center">
-        <button class="bg-primary text-light border-0 p-2 rounded-1">Remove From Cart</button>
+        <button class="bg-primary text-light border-0 p-2 rounded-1" id="RemoveBTN">Remove From Cart</button>
         <div class="quanityDiv">
         <button class="border-0 bg-transparent space text-danger fs-3" id ="decreament"> - </button>
         <button class="border-0 bg-transparent space text-success fs-3" id="increament"> + </button>
@@ -103,6 +103,7 @@ const UpdatePrice = () => {
   let total = 0;
   EachCards.forEach((item) => {
     console.log(item)
+    
     const numberELE = item.querySelector("#qty").textContent;
     const Price = item.querySelector(".discountPrice").textContent;
     const PriceELE = Price.replace("EGP", "");
@@ -112,3 +113,23 @@ const UpdatePrice = () => {
   console.log(total);
 };
 UpdatePrice();
+
+//Remove From Cart
+EachCards.forEach((item) => {
+  var RemoveBtt = item.querySelectorAll("#RemoveBTN")
+  console.log("klkl" ,RemoveBtt)
+  for(var i=0; i<RemoveBtt.length; i++ ){
+  var button = RemoveBtt[i]
+  button.addEventListener("click", function(e){
+       var buttonClicked = e.target
+       buttonClicked.parentElement.parentElement.parentElement.parentElement.remove()
+   
+  })
+} 
+})
+
+
+
+
+
+
